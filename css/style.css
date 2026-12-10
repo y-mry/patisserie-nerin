@@ -370,6 +370,7 @@ body {
                     object-position: center;
                     transform: scale(1.05);
                     transition: transform 6s ease-in-out;
+                    filter: brightness(0.8);
                 }
 
                 &.swiper-slide-active img {
@@ -392,8 +393,9 @@ body {
                     letter-spacing: 0.5em;
                     line-height: 2.2;
                     color: var(--white);
-                    text-shadow: 0 0 5px #f4d6af;
-                    ;
+                    text-shadow:
+                        0 0 5px #f4d6af,
+                        0 1px 4px rgba(0, 0, 0, 0.4);
                     opacity: 0;
                     animation: heroSoft 6s 0.5s forwards;
                 }
@@ -1928,7 +1930,8 @@ body.reserve {
 
 @media (width <=600px) {
 
-    body,body.subpage {
+    body,
+    body.subpage {
         .container {
             padding: 0 clamp(16px, 5vw, 120px);
         }
@@ -1990,7 +1993,7 @@ body.reserve {
                         text-orientation: upright;
                         font-size: 20px;
                         font-weight: 500;
-                        text-shadow: 0 0 5px var(--text), 0 0 12px var(--white);
+
 
                         .sp-not {
                             display: none;
@@ -2147,6 +2150,7 @@ body.reserve {
                 }
             }
         }
+
         main {
             .sub_main_img {
                 height: 160px;
@@ -2156,6 +2160,7 @@ body.reserve {
                 .sub-menu {
                     font-size: 22px;
                 }
+
                 .card-list {
                     .card {
                         .card-text {
