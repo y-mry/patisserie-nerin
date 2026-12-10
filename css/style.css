@@ -370,7 +370,7 @@ body {
                     object-position: center;
                     transform: scale(1.05);
                     transition: transform 6s ease-in-out;
-                    filter: brightness(0.8);
+                    filter: brightness(0.85);
                 }
 
                 &.swiper-slide-active img {
